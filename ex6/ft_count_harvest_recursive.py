@@ -1,7 +1,7 @@
-def ft_count_harvest_recursive():
+def ft_count_harvest_recursive() -> None:
     days = int(input("Days until harvest: "))
 
-    def count(day):
+    def count(day: int) -> None:
         if day > days:
             return
         print("Day", day)

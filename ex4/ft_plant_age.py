@@ -1,4 +1,4 @@
-def ft_plant_age():
+def ft_plant_age() -> None:
     days = int(input("Enter plant age in days: "))
     match days:
         case d if d > 60:
